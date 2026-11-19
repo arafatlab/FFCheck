@@ -29,7 +29,7 @@ Installation
 
 Clone the repository:
 
-git clone https://github.com/YOUR_USERNAME/FFCheck.git
+git clone https://github.com/arafatlab/FFCheck
 cd FFCheck
 
 Install dependencies:
